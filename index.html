@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="id" data-root="./">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SMAN 4 JAKARTA — REDESIGN</title>
+
+  <!-- Bootstrap 5.3.9 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <!-- Font Modern Profesional (Plus Jakarta Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <!-- CSS Global & index -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/index.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+    crossorigin="anonymous"></script>
+  <script src="js/index.js" defer></script>
+  <script src="js/global.js" defer></script>
+</head>
+
+<body data-page="index">
+
+  <!-- NAVBAR GLOBAL -->
+  <div id="global-navbar"></div>
+
+  <main class="konten-utama-index">
+
+    <section class="bagian-hero-sekolah">
+
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+
+          <!-- KOLOM TEKS -->
+          <div class="col-lg-6 text-white">
+
+            <span class="lencana-sambutan">
+              Website Redesign SMA Negeri 4 Jakarta
+            </span>
+
+            <h1 class="judul-hero-sekolah mt-4 mb-3">
+              Selamat Datang di
+              <span class="d-block">SMA Negeri 4 Jakarta</span>
+            </h1>
+
+            <p class="deskripsi-hero-sekolah mb-4">
+              Menghadirkan kemudahan akses informasi yang
+              cepat dan tepat, untuk dunia pendidikan
+              yang lebih baik.
+            </p>
+
+            <div class="slogan-hero mb-4" aria-label="Slogan SMA Negeri 4 Jakarta">
+
+              <!-- Tulisan tetap -->
+              <span class="slogan-awalan">#sman4</span>
+
+              <!-- Akhiran yang berubah -->
+              <span id="teksAkhiran">jaya</span>
+
+              <!-- Kursor mengetik -->
+              <span class="kursor-mengetik" aria-hidden="true">|</span>
+
+            </div>
+
+            <div class="hero-aksi">
+
+              <a href="pages/profil.html" class="btn tombol-utama-putih">
+                Profil Sekolah
+                <i class="bi bi-arrow-right ms-2"></i>
+              </a>
+
+              <a href="#bagian-berita" class="btn tombol-garis-putih">
+                Informasi Terkini
+              </a>
+
+            </div>
+
+          </div>
+
+          <!-- KOLOM GAMBAR -->
+          <div class="col-lg-6">
+
+            <div class="bingkai-slider-hero">
+
+              <div class="aksen-segi-atas"></div>
+
+              <div id="sliderKegiatanHero" class="carousel slide carousel-fade" data-bs-ride="carousel"
+                data-bs-interval="5000">
+
+                <div class="carousel-inner rounded-3 overflow-hidden shadow">
+
+                  <div class="carousel-item active">
+                    <img src="assets/foto1.jpg" class="d-block w-100 gambar-hero-sekolah"
+                      alt="Kegiatan upacara dan siswa SMA Negeri 4 Jakarta">
+                  </div>
+
+                  <div class="carousel-item">
+                    <img src="assets/foto2.jpg" class="d-block w-100 gambar-hero-sekolah"
+                      alt="Kegiatan pengibaran bendera di sekolah">
+                  </div>
+
+                  <div class="carousel-item">
+                    <img src="assets/foto3.jpg" class="d-block w-100 gambar-hero-sekolah"
+                      alt="Kegiatan guru dan tenaga pendidik SMA Negeri 4 Jakarta">
+                  </div>
+
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#sliderKegiatanHero"
+                  data-bs-slide="prev" aria-label="Gambar sebelumnya">
+
+                  <span class="tombol-geser-hero">
+                    <i class="bi bi-chevron-left"></i>
+                  </span>
+
+                </button>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#sliderKegiatanHero"
+                  data-bs-slide="next" aria-label="Gambar berikutnya">
+
+                  <span class="tombol-geser-hero">
+                    <i class="bi bi-chevron-right"></i>
+                  </span>
+
+                </button>
+
+              </div>
+
+              <div class="aksen-segi-bawah"></div>
+
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+
+      <!-- LENGKUNGAN BAWAH -->
+      <div class="lengkungan-bawah-hero">
+        <svg viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true">
+
+          <path d="M0,0 C380,110 1060,110 1440,0 L1440,110 L0,110 Z" fill="#ffffff">
+          </path>
+
+        </svg>
+      </div>
+    </section>
+
+    <!-- 2. BAGIAN PILAR KEUNGGULAN -->
+    <section class="bagian-spasi-standar bg-white">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 kotak-judul-bagian">
+          <span class="label-atas-bagian">Bergabunglah Bersama Kami</span>
+          <h2 class="judul-bagian mt-2">Meraih Cita-Cita dengan Belajar Menyenangkan</h2>
+          <p class="subjudul-bagian">Ekosistem pendidikan yang mendukung potensi akademik maupun non-akademik setiap
+            peserta didik.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <article class="kartu-pilar h-100">
+              <div class="ikon-pilar aksen-biru-muda"><i class="bi bi-journal-check"></i></div>
+              <h3 class="judul-kartu-pilar">Kurikulum Adaptif</h3>
+              <p class="teks-kartu-pilar">Pembelajaran berbasis proyek dan penguatan profil pelajar Pancasila yang
+                relevan dengan perkembangan zaman.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="kartu-pilar h-100">
+              <div class="ikon-pilar aksen-hijau"><i class="bi bi-award"></i></div>
+              <h3 class="judul-kartu-pilar">Prestasi Berkelanjutan</h3>
+              <p class="teks-kartu-pilar">Pembinaan intensif olimpiade sains, debat bahasa, olahraga, hingga seni di
+                tingkat provinsi dan nasional.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="kartu-pilar h-100">
+              <div class="ikon-pilar aksen-merah"><i class="bi bi-building-check"></i></div>
+              <h3 class="judul-kartu-pilar">Fasilitas Lengkap</h3>
+              <p class="teks-kartu-pilar">Laboratorium IPA dan komputer modern, perpustakaan digital, serta ruang kelas
+                berpendingin udara.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="kartu-pilar h-100">
+              <div class="ikon-pilar aksen-emas"><i class="bi bi-people"></i></div>
+              <h3 class="judul-kartu-pilar">Pendidik Kompeten</h3>
+              <p class="teks-kartu-pilar">Didukung tenaga pengajar tersertifikasi yang komunikatif, berdedikasi tinggi,
+                dan membimbing dengan sepenuh hati.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. BAGIAN STATISTIK DITERIMA PTN -->
+    <section class="bagian-statistik-ptn text-white">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 kotak-judul-bagian">
+          <span class="label-atas-bagian text-warning">Rekam Jejak Lulusan</span>
+          <h2 class="judul-bagian text-white mt-2">Serapan Perguruan Tinggi Negeri</h2>
+          <p class="text-white-50">Persentase sebaran lulusan SMA Negeri 4 Jakarta yang diterima di berbagai jalur masuk
+            PTN.</p>
+        </div>
+
+        <div class="row g-4 justify-content-center text-center">
+          <div class="col-6 col-md-3">
+            <div class="lingkaran-persen" style="--persen: 23;">
+              <span class="angka-persen">23%</span>
+            </div>
+            <p class="label-jalur-ptn mt-3">SNBP</p>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="lingkaran-persen" style="--persen: 20;">
+              <span class="angka-persen">20%</span>
+            </div>
+            <p class="label-jalur-ptn mt-3">SNBT</p>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="lingkaran-persen" style="--persen: 46;">
+              <span class="angka-persen">46%</span>
+            </div>
+            <p class="label-jalur-ptn mt-3">Mandiri PTN</p>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="lingkaran-persen" style="--persen: 11;">
+              <span class="angka-persen">11%</span>
+            </div>
+            <p class="label-jalur-ptn mt-3">Kedinasan & PTS</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. BAGIAN VISI & MISI -->
+    <section class="bagian-spasi-standar bg-white">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="label-atas-bagian">Arah & Tujuan</span>
+            <h2 class="judul-bagian mt-2 mb-3">Visi dan Misi Sekolah</h2>
+            <p class="teks-visi-utama mb-4">
+              “Terwujudnya peserta didik yang beriman, bertakwa, berakhlak mulia, cerdas, terampil, mandiri, dan
+              berwawasan global.”
+            </p>
+
+            <ul class="daftar-misi list-unstyled mb-4">
+              <li>
+                <span class="nomor-misi">01</span>
+                <span>Menumbuhkan penghayatan dan pengamalan nilai keagamaan serta budi pekerti luhur dalam kehidupan
+                  sehari-hari.</span>
+              </li>
+              <li>
+                <span class="nomor-misi">02</span>
+                <span>Melaksanakan pembelajaran aktif, inovatif, dan berbasis teknologi informasi untuk mengoptimalkan
+                  potensi siswa.</span>
+              </li>
+              <li>
+                <span class="nomor-misi">03</span>
+                <span>Membangun budaya literasi, kepedulian lingkungan, serta kolaborasi harmonis antarwarga
+                  sekolah.</span>
+              </li>
+            </ul>
+
+            <a href="pages/profil.html" class="btn tombol-biru-utama">
+              Selengkapnya <i class="bi bi-arrow-right ms-2"></i>
+            </a>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="wadah-foto-visi">
+              <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=900&q=80"
+                alt="Civitas Akademika SMAN 4 Jakarta" class="img-fluid rounded-3 shadow-sm">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. BAGIAN SAMBUTAN KEPALA SEKOLAH (BANNER VIDEO) -->
+    <section class="bagian-sambutan-kepsek text-center text-white">
+      <div class="container">
+        <div class="mx-auto kotak-judul-bagian">
+          <span class="label-atas-bagian text-warning">Prakata Pimpinan</span>
+          <h2 class="judul-bagian text-white mt-2 mb-3">Sambutan Kepala Sekolah</h2>
+          <p class="text-white-50 mb-4">
+            Simak pesan dan harapan Kepala SMA Negeri 4 Jakarta bagi seluruh peserta didik, orang tua, dan masyarakat.
+          </p>
+          <button type="button" class="tombol-putar-video" data-bs-toggle="modal" data-bs-target="#modalVideoSambutan"
+            aria-label="Putar Video Sambutan">
+            <i class="bi bi-play-fill"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. BAGIAN TESTIMONI ALUMNI -->
+    <section class="bagian-spasi-standar bg-white">
+      <div class="container">
+        <div class="row justify-content-center align-items-center g-4">
+          <div class="col-md-4 text-center">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80"
+              alt="Foto Alumni SMAN 4 Jakarta" class="foto-alumni-bulat shadow-sm">
+          </div>
+          <div class="col-md-7">
+            <div class="kartu-testimoni-alumni">
+              <div class="ikon-kutipan mb-3"><i class="bi bi-quote"></i></div>
+              <p class="isi-kutipan-alumni mb-4">
+                “Lingkungan belajar di SMAN 4 Jakarta membentuk kemandirian dan kedisiplinan saya sejak bangku SMA.
+                Dukungan para guru membuat saya percaya diri menembus perguruan tinggi impian.”
+              </p>
+              <div>
+                <h3 class="nama-alumni mb-0">Drs. Hendra Wijaya, M.Si.</h3>
+                <span class="jabatan-alumni">Alumni SMAN 4 Jakarta — Akademisi & Praktisi</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. BAGIAN DATA STATISTIK SEKOLAH -->
+    <section class="bagian-angka-sekolah text-white">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="h4 fw-bold text-white mb-1">Statistik Sekolah</h2>
+          <p class="small text-white-50 mb-0">Data terkini civitas akademika SMA Negeri 4 Jakarta</p>
+        </div>
+        <div class="row g-4 text-center pt-2">
+          <div class="col-6 col-md-3">
+            <div class="angka-besar-statistik">862</div>
+            <div class="keterangan-statistik">Peserta Didik</div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="angka-besar-statistik">56</div>
+            <div class="keterangan-statistik">Pendidik</div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="angka-besar-statistik">22</div>
+            <div class="keterangan-statistik">Tenaga Kependidikan</div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="angka-besar-statistik">24</div>
+            <div class="keterangan-statistik">Rombongan Belajar</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. BAGIAN GALERI & MEDIA SOSIAL -->
+    <section class="bagian-spasi-standar bg-white">
+      <div class="container">
+        <div class="text-center mx-auto mb-4 kotak-judul-bagian">
+          <span class="label-atas-bagian">Dokumentasi</span>
+          <h2 class="judul-bagian mt-2">Galeri Kegiatan</h2>
+          <p class="subjudul-bagian">Dokumentasi aktivitas pembelajaran, ekstrakurikuler, dan prestasi siswa.</p>
+        </div>
+
+        <!-- Navigasi Tab Galeri -->
+        <ul class="nav nav-tabs justify-content-center tab-galeri-sekolah mb-5" id="tabGaleriSekolah" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="tab-foto" data-bs-toggle="tab" data-bs-target="#panel-foto"
+              type="button" role="tab">
+              <i class="bi bi-images me-2"></i>Foto Kegiatan
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="tab-instagram" data-bs-toggle="tab" data-bs-target="#panel-instagram"
+              type="button" role="tab">
+              <i class="bi bi-instagram me-2"></i>Instagram
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link" id="tab-video" data-bs-toggle="tab" data-bs-target="#panel-video" type="button"
+              role="tab">
+              <i class="bi bi-camera-video me-2"></i>Video
+            </button>
+          </li>
+        </ul>
+
+        <div class="tab-content" id="isiTabGaleri">
+          <div class="tab-pane fade show active" id="panel-foto" role="tabpanel">
+            <div class="row g-3">
+              <div class="col-md-4">
+                <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=600&q=80"
+                  class="w-100 gambar-galeri-kotak" alt="Seminar Literasi Sekolah">
+              </div>
+              <div class="col-md-4">
+                <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=600&q=80"
+                  class="w-100 gambar-galeri-kotak" alt="Praktikum Laboratorium">
+              </div>
+              <div class="col-md-4">
+                <img src="https://images.unsplash.com/photo-1511629091441-ee46146481b6?auto=format&fit=crop&w=600&q=80"
+                  class="w-100 gambar-galeri-kotak" alt="Kegiatan Ekstrakurikuler">
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="panel-instagram" role="tabpanel">
+            <div class="row align-items-center g-4 p-4 rounded-3 border bg-light">
+              <div class="col-lg-5">
+                <span class="badge bg-success-subtle text-success mb-2">Media Sosial Resmi</span>
+                <h3 class="h4 fw-bold" style="color:#041e42;">Ikuti Akun Instagram Kami</h3>
+                <p class="text-secondary mb-3">Dapatkan informasi kegiatan harian siswa, pengumuman OSIS/MPK, dan
+                  dokumentasi acara sekolah melalui Instagram resmi <strong>@sman4jakarta</strong>.</p>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"
+                  class="btn tombol-biru-utama">
+                  Kunjungi Instagram <i class="bi bi-box-arrow-up-right ms-2"></i>
+                </a>
+              </div>
+              <div class="col-lg-7">
+                <div class="row g-2">
+                  <div class="col-4"><img
+                      src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=400&q=80"
+                      class="w-100 rounded-2 gambar-feed-ig" alt="Postingan IG 1"></div>
+                  <div class="col-4"><img
+                      src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=400&q=80"
+                      class="w-100 rounded-2 gambar-feed-ig" alt="Postingan IG 2"></div>
+                  <div class="col-4"><img
+                      src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=400&q=80"
+                      class="w-100 rounded-2 gambar-feed-ig" alt="Postingan IG 3"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="panel-video" role="tabpanel">
+            <div class="ratio ratio-16x9 rounded-3 overflow-hidden shadow-sm mx-auto" style="max-width: 760px;">
+              <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Profil Video SMAN 4 Jakarta"
+                allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. BAGIAN MANAJEMEN SEKOLAH -->
+    <section class="bagian-spasi-standar bagian-latar-abu">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-4">
+            <span class="label-atas-bagian">Struktur Pimpinan</span>
+            <h2 class="judul-bagian mt-2 mb-3">Manajemen Sekolah</h2>
+            <p class="subjudul-bagian mb-4">
+              Jajaran pimpinan dan wakil kepala sekolah yang bersinergi mengelola mutu akademik, kesiswaan, sarana
+              prasarana, serta hubungan masyarakat.
+            </p>
+            <a href="pages/profil.html" class="btn tombol-biru-utama">
+              Lihat Struktur Lengkap <i class="bi bi-arrow-right ms-2"></i>
+            </a>
+          </div>
+
+          <div class="col-lg-8">
+            <div class="row g-3">
+              <div class="col-md-4">
+                <div class="kartu-pimpinan text-center">
+                  <div class="latar-foto-pimpinan latar-kuning">
+                    <img
+                      src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80"
+                      alt="Kepala Sekolah">
+                  </div>
+                  <div class="p-3">
+                    <h3 class="nama-pimpinan">Dra. Ratna Dewi, M.Pd.</h3>
+                    <p class="jabatan-pimpinan mb-0">Kepala Sekolah</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="kartu-pimpinan text-center">
+                  <div class="latar-foto-pimpinan latar-merah-muda">
+                    <img
+                      src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80"
+                      alt="Wakil Bidang Kurikulum">
+                  </div>
+                  <div class="p-3">
+                    <h3 class="nama-pimpinan">Siti Nurhaliza, S.Pd.</h3>
+                    <p class="jabatan-pimpinan mb-0">Wakasek Bidang Kurikulum</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="kartu-pimpinan text-center">
+                  <div class="latar-foto-pimpinan latar-biru-soft">
+                    <img
+                      src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?auto=format&fit=crop&w=400&q=80"
+                      alt="Wakil Bidang Kesiswaan">
+                  </div>
+                  <div class="p-3">
+                    <h3 class="nama-pimpinan">Nadia Kusuma, M.Pd.</h3>
+                    <p class="jabatan-pimpinan mb-0">Wakasek Bidang Kesiswaan</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. BAGIAN BERITA & PENGUMUMAN -->
+    <section id="bagian-berita" class="bagian-spasi-standar bg-white">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 kotak-judul-bagian">
+          <span class="label-atas-bagian">Kabar Sekolah</span>
+          <h2 class="judul-bagian mt-2">Berita & Pengumuman Terbaru</h2>
+          <p class="subjudul-bagian">Informasi terkini seputar agenda akademik, prestasi siswa, dan pengumuman resmi
+            sekolah.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <article class="kartu-berita h-100">
+              <div class="sampul-berita">
+                <span class="lencana-kategori-berita">Akademik</span>
+                <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=600&q=80"
+                  alt="Berita Ujian Sekolah">
+              </div>
+              <div class="isi-kartu-berita">
+                <time class="tanggal-berita">28 November 2026</time>
+                <h3 class="judul-kartu-berita">Pelaksanaan Penilaian Akhir Semester Ganjil Tahun Ajaran 2026/2027</h3>
+                <p class="ringkasan-berita">Jadwal dan tata tertib pelaksanaan asesmen berbasis digital bagi seluruh
+                  peserta didik kelas X, XI, dan XII.</p>
+                <a href="#" class="btn tombol-biru-kecil mt-auto">Baca Selengkapnya</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <article class="kartu-berita h-100">
+              <div class="sampul-berita">
+                <span class="lencana-kategori-berita">Prestasi</span>
+                <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=600&q=80"
+                  alt="Berita Prestasi Siswa">
+              </div>
+              <div class="isi-kartu-berita">
+                <time class="tanggal-berita">22 November 2026</time>
+                <h3 class="judul-kartu-berita">Tim Basket Putra SMAN 4 Jakarta Raih Juara 1 Kejuaraan Antar-SMA DKI</h3>
+                <p class="ringkasan-berita">Kemenangan gemilang diraih pada laga final setelah melewati pertandingan
+                  ketat melawan perwakilan Jakarta Selatan.</p>
+                <a href="#" class="btn tombol-biru-kecil mt-auto">Baca Selengkapnya</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <article class="kartu-berita h-100">
+              <div class="sampul-berita">
+                <span class="lencana-kategori-berita">Pengumuman</span>
+                <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=600&q=80"
+                  alt="Sosialisasi SNPMB">
+              </div>
+              <div class="isi-kartu-berita">
+                <time class="tanggal-berita">15 November 2026</time>
+                <h3 class="judul-kartu-berita">Sosialisasi Seleksi Nasional Penerimaan Mahasiswa Baru (SNPMB)</h3>
+                <p class="ringkasan-berita">Bimbingan Konseling mengundang orang tua siswa kelas XII untuk mengikuti
+                  pengarahan strategi pemilihan program studi.</p>
+                <a href="#" class="btn tombol-biru-kecil mt-auto">Baca Selengkapnya</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-3">
+            <article class="kartu-berita h-100">
+              <div class="sampul-berita">
+                <span class="lencana-kategori-berita">Kegiatan</span>
+                <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=600&q=80"
+                  alt="Bulan Bahasa">
+              </div>
+              <div class="isi-kartu-berita">
+                <time class="tanggal-berita">04 November 2026</time>
+                <h3 class="judul-kartu-berita">Peringatan Bulan Bahasa dan Pentas Seni Budaya Nusantara</h3>
+                <p class="ringkasan-berita">Rangkaian lomba cipta puisi, musikalisasi, serta pameran karya literasi
+                  siswa memeriahkan halaman utama sekolah.</p>
+                <a href="#" class="btn tombol-biru-kecil mt-auto">Baca Selengkapnya</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Penanda Pengembang Halaman index -->
+        <div class="text-center mt-5 pt-3 border-top">
+          <small class="text-secondary">
+            Halaman index dirancang & dikembangkan oleh <strong>Arya</strong> — Tim Pengembangan Web SMAN 4 Jakarta.
+          </small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Video Sambutan -->
+  <div class="modal fade" id="modalVideoSambutan" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content bg-dark border-0">
+        <div class="modal-header border-0">
+          <h5 class="modal-title text-white fs-6">Sambutan Kepala SMAN 4 Jakarta</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <div class="modal-body p-0">
+          <div class="ratio ratio-16x9">
+            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Video Sambutan Kepala Sekolah"
+              allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Global -->
+  <div id="global-footer"></div>
+</body>
+
+</html>

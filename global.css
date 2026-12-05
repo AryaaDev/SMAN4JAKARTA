@@ -1,0 +1,684 @@
+/* =========================================================
+   GLOBAL DESIGN SYSTEM — Bootstrap 5.3.9
+   Tema putih, biru navy #041e42, dan tipografi Poppins.
+   Gunakan prefix school- agar tidak bentrok dengan CSS halaman.
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --school-navy: #041e42;
+  --school-navy-2: #082b59;
+  --school-blue: #174a82;
+  --school-white: #ffffff;
+  --school-ink: #17212f;
+  --school-muted: #64748b;
+  --school-line: #e7edf4;
+  --school-soft: #f5f8fc;
+  --school-shadow: 0 12px 32px rgba(4, 30, 66, 0.08);
+  --school-font: 'Poppins', 'Segoe UI', Arial, sans-serif;
+}
+
+
+/* =====================================================
+   GLOBAL NAVBAR ARYA
+   Bootstrap 5.3 | Professional Responsive Navigation
+===================================================== */
+
+
+/* =====================================================
+   01. STRUKTUR DASAR
+===================================================== */
+#global-navbar {
+    position: relative;
+    z-index: 1030;
+    width: 100%;
+    min-height: 88px;
+}
+
+#global-navbar .school-nav-wrap {
+    position: relative;
+    width: 100%;
+    background: #ffffff;
+    border-bottom: 1px solid var(--school-line);
+    box-shadow: 0 4px 20px rgba(4, 30, 66, 0.035);
+}
+
+#global-navbar .school-navbar {
+    display: flex;
+    align-items: center;
+    min-height: 88px;
+    padding: 10px 0;
+}
+
+
+/* =====================================================
+   02. LOGO SEKOLAH
+   Ukuran tetap agar tidak bergeser saat scrolling
+===================================================== */
+
+#global-navbar .school-brand {
+    position: relative;
+    display: inline-flex;
+    flex: 0 0 190px;
+    align-items: center;
+    justify-content: flex-start;
+
+    width: 190px;
+    height: 65px;
+    margin: 0;
+    padding: 0;
+
+    text-decoration: none;
+}
+
+/* Kedua gambar ditumpuk dalam satu ruang tetap */
+#global-navbar .school-brand-logo {
+    position: absolute;
+    inset: 0;
+
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+    object-position: left center;
+
+    opacity: 0;
+    pointer-events: none;
+
+    transition: opacity 240ms ease;
+}
+
+/* Logo berwarna menjadi tampilan default */
+#global-navbar .school-brand-logo--gelap {
+    opacity: 1;
+}
+
+#global-navbar .school-brand-logo--terang {
+    opacity: 0;
+}
+
+
+/* =====================================================
+   03. MENU DESKTOP
+===================================================== */
+
+#global-navbar .school-nav-list {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#global-navbar .school-navbar .nav-link {
+    position: relative;
+    padding: 12px 11px !important;
+
+    color: #26364b;
+    font-family: var(--school-font);
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: color 200ms ease;
+}
+
+#global-navbar .school-navbar .nav-link::after {
+    position: absolute;
+    right: 11px;
+    bottom: 5px;
+    left: 11px;
+
+    height: 2px;
+    border-radius: 4px;
+
+    background: var(--school-navy);
+    content: '';
+
+    transform: scaleX(0);
+    transform-origin: left;
+
+    transition: transform 200ms ease;
+}
+
+#global-navbar .school-navbar .nav-link:hover,
+#global-navbar .school-navbar .nav-link:focus-visible,
+#global-navbar .school-navbar .nav-link.active {
+    color: var(--school-navy);
+}
+
+#global-navbar .school-navbar .nav-link:hover::after,
+#global-navbar .school-navbar .nav-link:focus-visible::after,
+#global-navbar .school-navbar .nav-link.active::after {
+    transform: scaleX(1);
+}
+
+
+/* =====================================================
+   04. TOMBOL HAMBURGER
+   Ukuran dan posisi selalu tetap
+===================================================== */
+
+/* ==========================================
+   TOMBOL HAMBURGER GLOBAL - ARYA
+========================================== */
+/* Pengaturan dasar tombol */
+#global-navbar .school-toggler {
+    flex: 0 0 48px;
+    width: 48px;
+    min-width: 48px;
+    height: 42px;
+    padding: 0;
+
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid rgba(4, 30, 66, 0.22);
+    border-radius: 9px;
+
+    background: transparent;
+    box-shadow: none !important;
+}
+
+/* Ikon hamburger */
+#global-navbar .navbar-toggler-icon {
+    width: 24px;
+    height: 24px;
+    background-size: 22px 22px;
+}
+
+/* ==========================================
+   DESKTOP - SEMBUNYIKAN HAMBURGER
+========================================== */
+
+@media (min-width: 992px) {
+
+    #global-navbar .school-toggler {
+        display: none !important;
+    }
+
+}
+
+/* ==========================================
+   TABLET DAN MOBILE - TAMPILKAN HAMBURGER
+========================================== */
+
+@media (max-width: 991.98px) {
+
+    #global-navbar .school-toggler {
+        display: inline-flex;
+    }
+
+}
+
+/* =====================================================
+   05. index - NAVBAR TRANSPARAN
+===================================================== */
+body[data-page="index"] #global-navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    min-height: 88px;
+}
+
+body[data-page="index"] #global-navbar .school-nav-wrap {
+    background: transparent;
+    border-bottom: 1px solid transparent;
+    box-shadow: none;
+
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+
+    transition:
+        background-color 240ms ease,
+        box-shadow 240ms ease,
+        border-color 240ms ease;
+}
+
+/* Menampilkan logo putih */
+body[data-page="index"]:not(.navbar-scrolled)
+#global-navbar .school-brand-logo--terang {
+    opacity: 1;
+}
+
+body[data-page="index"]:not(.navbar-scrolled)
+#global-navbar .school-brand-logo--gelap {
+    opacity: 0;
+}
+
+/* Menu putih */
+body[data-page="index"]:not(.navbar-scrolled)
+#global-navbar .school-navbar .nav-link {
+    color: #ffffff;
+}
+
+body[data-page="index"]:not(.navbar-scrolled)
+#global-navbar .school-navbar .nav-link::after {
+    background: #ffffff;
+}
+
+/* Hamburger putih */
+body[data-page="index"]:not(.navbar-scrolled)
+#global-navbar .school-toggler {
+    border-color: rgba(255, 255, 255, 0.55);
+}
+
+body[data-page="index"]:not(.navbar-scrolled)
+#global-navbar .navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+
+/* =====================================================
+   06. index - NAVBAR SAAT SCROLLING
+===================================================== */
+/* Background berubah menjadi putih */
+body[data-page="index"].navbar-scrolled
+#global-navbar .school-nav-wrap {
+    background: rgba(255, 255, 255, 0.98);
+
+    border-bottom: 1px solid var(--school-line);
+    box-shadow: 0 5px 22px rgba(4, 30, 66, 0.08);
+
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+}
+
+/* Logo berwarna muncul */
+
+body[data-page="index"].navbar-scrolled
+#global-navbar .school-brand-logo--terang {
+    opacity: 0;
+}
+
+body[data-page="index"].navbar-scrolled
+#global-navbar .school-brand-logo--gelap {
+    opacity: 1;
+}
+
+/* Menu berubah menjadi navy */
+
+body[data-page="index"].navbar-scrolled
+#global-navbar .school-navbar .nav-link {
+    color: var(--school-navy);
+}
+
+body[data-page="index"].navbar-scrolled
+#global-navbar .school-navbar .nav-link::after {
+    background: var(--school-navy);
+}
+
+/* Hamburger navy */
+
+body[data-page="index"].navbar-scrolled
+#global-navbar .school-toggler {
+    border-color: rgba(4, 30, 66, 0.22);
+}
+
+body[data-page="index"].navbar-scrolled
+#global-navbar .navbar-toggler-icon {
+    filter: none;
+}
+
+/* =====================================================
+   07. RESPONSIVE TABLET DAN MOBILE
+===================================================== */
+@media (max-width: 991.98px) {
+
+    /* ==========================================
+       1. HEADER UTAMA
+    ========================================== */
+    #global-navbar,
+    #global-navbar .school-navbar {
+        height: 76px;
+        min-height: 76px;
+    }
+
+    #global-navbar .school-navbar {
+        padding: 0;
+    }
+
+    /* Mengatur posisi logo dan hamburger */
+    #global-navbar .school-navbar > .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        position: static;
+
+        width: 100%;
+        min-height: 76px;
+
+        padding-left: 22px;
+        padding-right: 22px;
+    }
+
+    /* ==========================================
+       2. LOGO
+       Ukuran tidak berubah saat scrolling
+    ========================================== */
+
+    #global-navbar .school-brand {
+        flex: 0 0 165px;
+        width: 165px;
+        height: 56px;
+    }
+
+    /* ==========================================
+       3. HAMBURGER
+       Tidak menempel di tepi layar
+    ========================================== */
+
+    #global-navbar .school-toggler {
+        display: inline-flex;
+        flex: 0 0 46px;
+
+        width: 46px;
+        min-width: 46px;
+        height: 42px;
+
+        margin: 0;
+        padding: 0;
+    }
+
+    #global-navbar .navbar-toggler-icon {
+        width: 23px;
+        height: 23px;
+        background-size: 22px 22px;
+    }
+
+    /* ==========================================
+       4. DROPDOWN MENU
+       Putih dan konsisten pada semua kondisi
+    ========================================== */
+
+    #global-navbar .school-nav-wrap {
+        position: relative;
+    }
+
+    #global-navbar .navbar-collapse {
+        position: absolute;
+
+        top: 100%;
+        left: 0;
+        right: 0;
+
+        width: 100%;
+        margin: 0;
+        padding: 10px 22px 16px;
+
+        background: #ffffff;
+        border: none;
+        border-radius: 0;
+
+        box-shadow: 0 10px 24px rgba(4, 30, 66, 0.10);
+
+        z-index: 1031;
+
+        max-height: calc(100vh - 76px);
+        overflow-y: auto;
+    }
+
+    /* Susunan daftar menu */
+    #global-navbar .school-nav-list {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch !important;
+
+        gap: 0;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* WARNA MENU SELALU NAVY */
+    #global-navbar .navbar-collapse .nav-link,
+    #global-navbar .navbar-collapse .nav-link:hover,
+    #global-navbar .navbar-collapse .nav-link:focus,
+    #global-navbar .navbar-collapse .nav-link.active {
+        display: flex;
+        align-items: center;
+
+        min-height: 52px;
+        padding: 10px 2px !important;
+
+        color: #041e42 !important;
+
+        font-size: 15px;
+        font-weight: 600;
+    }
+
+    /* Garis menu aktif juga selalu navy */
+    #global-navbar .navbar-collapse .nav-link::after {
+        background: #041e42 !important;
+    }
+
+}
+
+/* =====================================================
+   HP KECIL
+===================================================== */
+
+@media (max-width: 575.98px) {
+    #global-navbar,
+    #global-navbar .school-navbar,
+    #global-navbar .school-navbar > .container {
+        height: 70px;
+        min-height: 70px;
+    }
+
+    #global-navbar .school-brand {
+        flex-basis: 155px;
+        width: 155px;
+        height: 52px;
+    }
+
+    #global-navbar .school-toggler {
+        flex-basis: 44px;
+        width: 44px;
+        min-width: 44px;
+        height: 42px;
+    }
+
+    #global-navbar .navbar-collapse {
+        max-height: calc(100vh - 70px);
+    }
+
+}
+
+/* =====================================================
+   AKSESIBILITAS
+===================================================== */
+@media (prefers-reduced-motion: reduce) {
+
+    #global-navbar .school-nav-wrap,
+    #global-navbar .school-brand-logo,
+    #global-navbar .school-toggler,
+    #global-navbar .navbar-toggler-icon,
+    #global-navbar .school-navbar .nav-link,
+    #global-navbar .school-navbar .nav-link::after {
+        transition: none;
+    }
+
+}
+
+
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--school-ink);
+  background: var(--school-white);
+  font-family: var(--school-font);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+
+
+/* FOOTER */
+.school-footer {
+  position: relative;
+  overflow: hidden;
+  padding: 68px 0 0;
+  color: rgba(255, 255, 255, 0.78);
+  background: var(--school-navy);
+}
+.school-footer::before {
+  position: absolute;
+  top: -150px;
+  right: -100px;
+  width: 360px;
+  height: 360px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 50%;
+  box-shadow: 0 0 0 38px rgba(255,255,255,0.018), 0 0 0 78px rgba(255,255,255,0.014);
+  content: '';
+  pointer-events: none;
+}
+.school-footer-main { position: relative; padding-bottom: 48px; }
+.school-footer-brand {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    width: 190px;
+    max-width: 100%;
+    margin-bottom: 20px;
+}
+
+.school-footer-logo {
+    display: block;
+
+    width: 100%;
+    height: 65px;
+
+    object-fit: contain;
+    object-position: left center;
+}
+
+@media (max-width: 575.98px) {
+    .school-footer-brand {
+        width: 165px;
+    }
+
+    .school-footer-logo {
+        height: 56px;
+    }
+}
+
+.school-footer-description {
+  max-width: 350px;
+  margin: 0 0 22px;
+  color: rgba(255,255,255,0.70);
+  font-size: 15px;
+  line-height: 1.95;
+}
+.school-footer-title {
+  margin: 7px 0 22px;
+  color: var(--school-white);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.025em;
+}
+.school-footer-title::after {
+  display: block;
+  width: 32px;
+  height: 2px;
+  margin-top: 11px;
+  border-radius: 3px;
+  background: rgba(255,255,255,0.68);
+  content: '';
+}
+.school-footer-links,
+.school-footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.school-footer-links a,
+.school-footer-contact a {
+  color: rgba(255,255,255,0.72);
+  font-size: 15px;
+  text-decoration: none;
+  transition: color 160ms ease, padding 160ms ease;
+}
+.school-footer-links a:hover,
+.school-footer-contact a:hover {
+  padding-left: 3px;
+  color: var(--school-white);
+}
+.school-footer-contact li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: rgba(255,255,255,0.72);
+  font-size: 15px;
+  line-height: 1.8;
+}
+.school-footer-contact i {
+  min-width: 16px;
+  margin-top: 2px;
+  color: rgba(255,255,255,0.95);
+  font-size: 15px;
+}
+.school-footer-contact span { max-width: 190px; }
+.school-footer-social { display: flex; gap: 9px; }
+.school-footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid rgba(255,255,255,0.22);
+  border-radius: 50%;
+  color: var(--school-white);
+  font-size: 14px;
+  text-decoration: none;
+  transition: background 160ms ease, border-color 160ms ease;
+}
+.school-footer-social a:hover {
+  border-color: rgba(255,255,255,0.55);
+  background: rgba(255,255,255,0.12);
+}
+.school-footer-bottom {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 67px;
+  border-top: 1px solid rgba(255,255,255,0.15);
+}
+.school-footer-bottom p {
+  margin: 0;
+  color: rgba(255,255,255,0.58);
+  font-size: 12px;
+}
+.school-footer-bottom a {
+  color: rgba(255,255,255,0.75);
+  font-size: 11px;
+  text-decoration: none;
+}
+.school-footer-bottom a:hover { color: var(--school-white); }
+
+@media (max-width: 991.98px) {
+  .school-navbar { min-height: 76px; }
+  .school-nav-list { align-items: stretch !important; gap: 0; padding: 12px 0 5px; }
+  .school-navbar .nav-link { padding: 10px 2px !important; }
+  .school-navbar .nav-link::after { right: auto; bottom: 5px; left: 2px; width: 34px; }
+}
+@media (max-width: 575.98px) {
+  body { font-size: 13px; }
+  .school-navbar { min-height: 70px; }
+  .school-footer { padding-top: 48px; }
+  .school-footer-main { padding-bottom: 32px; }
+  .school-footer-bottom { align-items: flex-start; flex-direction: column; justify-content: center; padding: 16px 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}

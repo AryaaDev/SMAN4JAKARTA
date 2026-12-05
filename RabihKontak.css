@@ -1,0 +1,82 @@
+.bagian-kontak {
+  background-color: #f2f6fc;
+  padding-top: 70px !important;
+  padding-bottom: 80px !important;
+}
+
+.wadah-kontak {
+  max-width: 1140px;
+}
+
+.judul-kontak {
+  color: #1e293b;
+  margin-bottom: 12px;
+}
+
+.deskripsi-kontak {
+  max-width: 640px;
+  line-height: 1.6;
+}
+
+.pembungkus-peta {
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #ffffff;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+  margin-bottom: 60px !important;
+}
+
+.kartu-kontak {
+  position: relative;
+  width: 100%;
+  height: calc(100% - 38px);
+  margin-top: 38px;
+  padding: 55px 20px 28px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.kartu-kontak:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 32px rgba(0, 53, 204, 0.08);
+}
+
+.kotak-ikon {
+  position: absolute;
+  top: -38px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 76px;
+  height: 76px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  font-size: 1.75rem;
+  color: #041E42 ;
+}
+
+.kotak-ikon .bi-at {
+  font-size: 2.15rem;
+}
+
+.btn.tombol-kontak {
+  background-color: #041E42 ;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.875rem;
+  padding: 9px 22px;
+  border-radius: 6px;
+  border: none;
+  transition: background-color 0.2s ease;
+}
+
+.btn.tombol-kontak:hover {
+  background-color: #041E42 ;
+  color: #ffffff;
+}
